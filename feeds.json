@@ -108,5 +108,14 @@
   {
     "title": "VillageSQL Blog",
     "url": "https://villagesql.com/blog/rss/"
+  },
+  {
+    "title": "Anriku Patterns",
+    "url": "https://anriku.com/en/patterns/feed.xml",
+    "filter_tags": [
+      "Postgres",
+      "PostgreSQL",
+      "AlloyDB"
+    ]
   }
 ]
